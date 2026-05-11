@@ -18,3 +18,17 @@ In developing this project we attempted to follow some [fundamental principles](
 * Let's use Razor for "Themes"
 * Port the custom logging solution to use .NET Core
 * DI (Dependency Injection) all the things (avoid massive static objects)
+
+### Documentation
+
+| Page | Description |
+|---|---|
+| [Deployment](https://github.com/poppastring/dasblog-core/wiki/1.-Deployment) | NuGet template, Azure, self-hosted, local |
+| [Configure your blog](https://github.com/poppastring/dasblog-core/wiki/2.-Configure-your-blog) | Security, settings, themes, static pages, ActivityPub, CDN |
+| [Create a blog post](https://github.com/poppastring/dasblog-core/wiki/3.-Create-a-blog-post) | Browser editor, Open Live Writer |
+| [Designing a theme](https://github.com/poppastring/dasblog-core/wiki/4.-Designing-a-theme) | Theme editor, Razor views, built-in themes |
+| [Tag Helpers & Partial Views](https://github.com/poppastring/dasblog-core/wiki/5.-Tag-Helpers-&-Partial-Views) | Components for theme development |
+| [Architecture](https://github.com/poppastring/dasblog-core/wiki/6.-DasBlog-architecture) | Solution structure and project roles |
+| [Migrating from DasBlog](https://github.com/poppastring/dasblog-core/wiki/7.-Migrating-from-DasBlog) | Three-step migration from classic DasBlog |
+| [Azure App Services](https://github.com/poppastring/dasblog-core/wiki/Azure-App-Services) | Step-by-step Azure deployment guides |
+| [CLI Reference](https://github.com/poppastring/dasblog-core/wiki/CLI-Reference) | Command line tools for configuration |
