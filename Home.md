@@ -7,6 +7,9 @@ One of the primary goals of this project is to preserve the essence of the origi
 * Create and edit blog posts from the browser or tools like [Open Live Writer](https://openlivewriter.com/)
 * [Theme management](https://github.com/poppastring/dasblog-core/wiki/4.-Designing-a-theme) with a built-in editor for creating, customizing, and switching themes
 * Comment moderation, categories, and RSS/Atom feeds
+* Search and archive browsing
+* Social sharing (Twitter/X, Facebook, LinkedIn, Reddit, BlueSky)
+* Sitemap generation
 * [Flexible deployment](https://github.com/poppastring/dasblog-core/wiki/1.-Deployment) to Azure, Linux, Windows, or localhost
 
 ### Our guiding principles
