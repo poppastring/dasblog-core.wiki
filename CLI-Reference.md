@@ -6,7 +6,7 @@ The `dasblog-core` executable supports the following commands for configuration 
 |---|---|
 | `dasblog-core init` | Initialize environment-specific config files |
 | `dasblog-core environment` | Print current configuration and environment values |
-| `dasblog-core resetpassword` | Reset all user passwords to the default |
+| `dasblog-core resetpassword` | Clear every user's password and force first-run setup on next start (prompts for confirmation; pass `-y` to skip) |
 | `dasblog-core config root <url>` | Set the site root URL |
 | `dasblog-core config env <value>` | Set the ASP.NET Core environment (omit value to clear) |
 | `dasblog-core config theme <name>` | Set the active theme |
