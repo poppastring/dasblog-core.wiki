@@ -12,6 +12,15 @@ One of the primary goals of this project is to preserve the essence of the origi
 * Sitemap generation
 * [Flexible deployment](https://github.com/poppastring/dasblog-core/wiki/1.-Install) to Azure, Linux, Windows, or localhost
 
+### Project values
+
+DasBlog is built for the open web.
+
+* Every post is public by default and lives at a stable URL.
+* The project will not ship paywalls, member-only content, or paid-subscription tiers.
+* Where it makes sense, DasBlog favors open standards (RSS, Atom, oEmbed, MetaWeblog) so your content stays portable and your readers stay free to choose how they receive it.
+* Your posts are XML files on your disk. No database, no lock-in, no third-party account required to read or write.
+
 ### Our guiding principles
 
 In developing this project we attempted to follow some [fundamental principles](https://www.poppastring.com/blog/one-hard-thing-in-software-engineering):
