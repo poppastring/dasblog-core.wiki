@@ -12,15 +12,25 @@ One of the primary goals of this project is to preserve the essence of the origi
 * Sitemap generation
 * [Flexible deployment](https://github.com/poppastring/dasblog-core/wiki/1.-Install) to Azure, Linux, Windows, or localhost
 
+### Project values
+
+DasBlog is built for the open web.
+
+* Every post is public by default and lives at a stable URL.
+* The project will not ship paywalls, member-only content, or paid-subscription tiers.
+* Where it makes sense, DasBlog favors open standards (RSS, Atom, oEmbed, MetaWeblog) so your content stays portable and your readers stay free to choose how they receive it.
+* Your posts are XML files on your disk. No database, no lock-in, no third-party account required to read or write.
+
 ### Our guiding principles
 
-In developing this project we attempted to follow some [fundamental principles](https://www.poppastring.com/blog/one-hard-thing-in-software-engineering):
+These principles guide what we build and what we deliberately leave out. They follow on from [a fundamental thought on software engineering](https://www.poppastring.com/blog/one-hard-thing-in-software-engineering):
 
-* Pragmatically reuse original DasBlog projects where feasible (includes reusing existing config files).
-* Do not be afraid to abandon features/projects that are easily solved with a NuGet package (Pop3, CAPTCHA, Noda Time, etc.)
-* Let's use Razor for "Themes"
-* Port the custom logging solution to use .NET Core
-* DI (Dependency Injection) all the things (avoid massive static objects)
+* **Preserve compatibility with classic DasBlog content and tooling.** Existing posts, configuration, and Open Live Writer / MetaWeblog clients keep working. Migrating a classic blog should be a copy, not a rewrite.
+* **Persistence stays simple.** Posts and configuration are XML files on disk. No database, no ORM, no external state store.
+* **Brownfield-friendly.** Every change should be safe to drop into a running production blog. Schema changes are additive or come with a migration.
+* **Prefer well-maintained packages over reinvention.** If a problem is solved cleanly upstream, we take the dependency instead of carrying our own copy.
+* **Themes are code.** Razor views, not configuration files dressed up as templates.
+* **Idiomatic modern .NET.** Constructor injection, async by default, central package management, target the current LTS or later.
 
 ### Documentation
 
